@@ -5,41 +5,41 @@ Acquire-By-Hash: yes
 Architectures: arm64
 Codename: bookworm
 Components: main
-Date: Sat, 12 Dec 2026 22:55:51 +0000
+Date: Sun, 13 Dec 2026 22:38:02 +0000
 Description: Pre-compiled ROS Noetic packages for Orange Pi 3B (ARM64)
 Label: Orange Pi 3B ROS Noetic
 Origin: Orange Pi 3B ROS Noetic Repository
 Suite: bookworm
 Version: 12
 MD5Sum:
- 7eb922a0ce33eab21c821fdb60d8eb2d              289 Release
+ 9dc1e82c298618263c98f3055a89c8c2              289 Release
  013c1a215852e2850196a6d4889698fc           162855 main/binary-arm64/Packages
  e82f65590b535c7eb9375f6f5c333ecb            44520 main/binary-arm64/Packages.gz
 SHA1:
- 82d9f40d239afec03db79543aa1ad99a3b043b2e              289 Release
+ 8d16188e3f4b479e592e13f5d659560f85954af5              289 Release
  7adf0fd2c637d382a825b2c748dde2aa9c14ea72           162855 main/binary-arm64/Packages
  455495e51d1e0e181476a4d77fce50ed0fe3ce13            44520 main/binary-arm64/Packages.gz
 SHA256:
- e5853cf0b5edf85488dcf4a76055cc08b42a09812cb9f832d05e08c7a3e93965              289 Release
+ d0cdb8901e05d6e74705c7a73bee86cdd11cd2c53da4403f089941b5358d6fe1              289 Release
  f401e264d813f2bc5ec0a0c260f0a99737da68fac0b8f94108cddb87498acc81           162855 main/binary-arm64/Packages
  790806f60c054aa185388f03a9ace8514ac3333835f066db42a74ea570150142            44520 main/binary-arm64/Packages.gz
 SHA512:
- 252dfe9eb05157f5055472734c5e034fbfc94ee9dc382712c5c4af8187d04e15136e602fb58abc6146aedfc4f8818a8f2b1ba57b7f258202036f79cdbe8c5653              289 Release
+ c61b7cf8170ca31f5883b6812a735d7c39831e648f9973a5c871753c84af21dc001084344f9b5379f74174173a17dde5cc85b839206eb6998ab3829760d13cc0              289 Release
  fe10629d6a5144e57ea2f46b858834105f486cfea899aefe1b8569b5a8b9048212e991dc29b596e5b299bc7a0bccae9fd4c84fb9d7c8d1e772b6120fe5aab7e1           162855 main/binary-arm64/Packages
  ba2702d0fb597e4b796016943c5d977764ad37922c7d97cc8ad104fb7b0ebfc57fc9cea8b90ba68e1da8a1284f4602d37ebf4672b887c65514d1c7181aac7be4            44520 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEZdjwhMAWvwDptARQd6AJ/Dr/AAAFAmsd0PcACgkQd6AJ/Dr/
-AAA4Bw/+K1qAk6PuL0fFzrLiA/9hC5VTDuKc+Q6yf5aw2NZv3EGZcU9TGhNI04CP
-POmfdT0DC9j7S5cTwsVvHJJOdT4LwFeExYUooNQK4DuFPW1P9RtMXMWjmLRsvzQY
-zIoZO9MSeqhm3hDEMMfh1DbeTIdq23XguQKQrkPY1XYIreZt0411lFZJ4+LP8VHg
-vlSZyWCYTNymXl6QEjaM+hGFmGvAaaVxszWc79TYUz+W71X2vStFtLzz9i3ANvIU
-Frp7AGhShgcMCS/Y19X01Y9Ty7eMcgG7m4Lt+S32CJgFP/7kx6cLGMzcC4bQZpiu
-84K7P2YL5RQ87ncYgCnhaGyU+VNd9VArWjWt0cWMMASnVyVzP74IGm7YekaK6N0A
-8yhhQIyxTxrhUWwkBOPLn8//j/TL078Tu/NG0YFM7Yj5yrsYc8qsYbFSZkhORcdB
-gYMBM8DS9KKtxhCu9vSSXdZ8foNJXbn/bK3vxrzb+OzinUIyr48AOrZZoT45vE8K
-ZGlMlUbkjSZGGKtLb2eQcQVCtz+fY2nXq0l+4R7WiJAPEa/PCGfIz4knFMxDiDG+
-CtL40/4Gw07UhJyhRgw4l06DAL54gZ/A3/RSsLSMd9EgGb9hRf7rPuAPEr7//4Fp
-fVkiswB+zz3mhmsOif+wk3JOIUEp4WiNcCX0xNmFOxiOIxkdeoM=
-=OalP
+iQIzBAEBCgAdFiEEZdjwhMAWvwDptARQd6AJ/Dr/AAAFAmsfHkoACgkQd6AJ/Dr/
+AAAV7g//T/b5+QVds5zl4NmlSQGwaxv2zzkz+MbHIMHfdT5iqPvIZTfTWVPvHwe/
+Z5KyN1ZEDPBIIAXnUwwOcP9ATZNqTjBX26W2dnohQk1zEmWZEW0bQfieDutR8zJ0
+Ma+4kqEhnJfDovaxEGSCnsKLJ7qPI1dZwk6sQbyh/FFGO8CK4a928K0f1CUmZ2Hg
+6IC6kIjb5792lUM8FXKcAvAuvFDilVotDkWXK89+w/wiBNSoMNACSPQLyWZDL6JA
+RmLfHE6q3p/6pr777OXhxZ+0uyk6Mi0fq5lNRn9mM+57IuYIWFDsPMPd9UTP0nl3
+Cbvy/6WjP9iZTBRfbQ9o75hjPMqIN9aBzNZVZPM3+Y/1PGZD4B4vV6PGSeP9e0Ck
+ESvSyYMrzkssasUBpwTeegr3pDLt3pye9maMeZavPW8EyWf9jw/yBuRwc1Tm0Oce
+AjkbyblItAi6sXs4VVKJJzwfBWEIOzzfIxOkZo2YgVM9Jr3Htdbhan8vLUS/ZnXo
+cruFTWv2vw8wl3hC2Yxm3OU+tobj0N42Ok5j1WlIktOwTSmC0JFMFLaUoX1LQj/a
+HTujTwSaL06G1dWarJUgvq1uQK+YfsAVm4jlCaM3WAuReNArUVdrmrfpb4LkFqMO
+021hfqTVx+hNtedSXkuG+77CiPpSdDnyn8+7TeYOCmUjM27rq6g=
+=cAkl
 -----END PGP SIGNATURE-----
